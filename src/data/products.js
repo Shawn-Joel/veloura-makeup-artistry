@@ -1,14 +1,45 @@
-﻿export const productCategories = ['Brushes', 'Lip Kits', 'Setting Sprays', 'Tools & Accessories']
+﻿export const productCategories = [
+  'Kajal & Liners',
+  'Lipsticks',
+  'Highlighters & Glow',
+  'Setting & Prep Sprays',
+]
 
 export const products = [
   {
-    id: 'prd-lip-velvet-rose',
-    name: 'Velvet Rose Lip Kit',
-    category: 'Lip Kits',
+    id: 'prd-kajal-matte',
+    name: 'Smudge-Proof Matte Kajal',
+    category: 'Kajal & Liners',
     description:
-      'A creamy matte lipstick paired with a matching liner for a defined, plush pout that lasts.',
-    price: 32,
-    originalPrice: 40,
+      'An intense black, waterproof kajal that glides on smoothly and stays put through Chennai heat and long wedding days.',
+    price: 499,
+    image:
+      'https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=900&q=80',
+    badge: 'Bestseller',
+    inStock: true,
+    rating: 4.8,
+  },
+  {
+    id: 'prd-liner-hd',
+    name: 'HD Precision Liquid Liner',
+    category: 'Kajal & Liners',
+    description:
+      'A quick-dry, smudge-resistant liner with a precise tip for sharp wings and defined bridal eyes.',
+    price: 649,
+    image:
+      'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80',
+    badge: null,
+    inStock: true,
+    rating: 4.7,
+  },
+  {
+    id: 'prd-lip-maroon',
+    name: 'Transfer-Proof Liquid Lipstick — Bridal Maroon',
+    category: 'Lipsticks',
+    description:
+      'A rich maroon liquid lipstick with a comfortable matte finish that won’t transfer through rituals and celebrations.',
+    price: 899,
+    originalPrice: 1099,
     image:
       'https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=900&q=80',
     badge: 'Bestseller',
@@ -16,51 +47,64 @@ export const products = [
     rating: 4.9,
   },
   {
-    id: 'prd-lip-nude-edit',
-    name: 'The Nude Edit Lip Kit',
-    category: 'Lip Kits',
+    id: 'prd-lip-terracotta',
+    name: 'Transfer-Proof Liquid Lipstick — Terracotta Nude',
+    category: 'Lipsticks',
     description:
-      'Your everyday nude trio with liner, satin lipstick, and a gloss for effortless dimension.',
-    price: 38,
+      'A warm terracotta nude made for Indian skin tones — lightweight, long-wear, and perfect for sangeet or everyday glam.',
+    price: 849,
     image:
-      'https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1631214540553-ff044a3ff1d4?auto=format&fit=crop&w=900&q=80',
     badge: 'New',
     inStock: true,
     rating: 4.8,
   },
   {
-    id: 'prd-brush-pro-set',
-    name: 'Pro Essentials Brush Set',
-    category: 'Brushes',
+    id: 'prd-lip-brown',
+    name: 'Velvet Matte Lipstick — Rose Brown',
+    category: 'Lipsticks',
     description:
-      'A 10-piece vegan brush set for seamless blending, sculpting, and precise detailing.',
-    price: 56,
+      'A creamy rose-brown matte lipstick that flatters deeper and medium Indian skin tones with all-day comfort.',
+    price: 799,
     image:
-      'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80',
-    badge: 'Bestseller',
-    inStock: true,
-    rating: 4.9,
-  },
-  {
-    id: 'prd-brush-glow',
-    name: 'Glow Finish Brush Duo',
-    category: 'Brushes',
-    description:
-      'Two ultra-soft brushes designed for flawless foundation and a diffused highlight finish.',
-    price: 24,
-    image:
-      'https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1591360236480-4ed861025fa1?auto=format&fit=crop&w=900&q=80',
     badge: null,
     inStock: true,
     rating: 4.7,
   },
   {
-    id: 'prd-spray-all-day',
-    name: 'All-Day Setting Spray',
-    category: 'Setting Sprays',
+    id: 'prd-strobe-gold',
+    name: 'Gold Strobe Cream',
+    category: 'Highlighters & Glow',
     description:
-      'A weightless, fine-mist setting spray that locks in your look with a natural, skin-like finish.',
-    price: 28,
+      'A radiant gold strobe cream that adds a bridal-lit glow to cheekbones and collarbones without looking oily in humid weather.',
+    price: 1299,
+    image:
+      'https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=900&q=80',
+    badge: 'Bestseller',
+    inStock: true,
+    rating: 4.9,
+  },
+  {
+    id: 'prd-highlighter-champagne',
+    name: 'Champagne Glow Highlighter',
+    category: 'Highlighters & Glow',
+    description:
+      'A finely milled champagne highlighter that melts into the skin for a soft, luminous finish on Indian complexions.',
+    price: 1199,
+    image:
+      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80',
+    badge: null,
+    inStock: true,
+    rating: 4.7,
+  },
+  {
+    id: 'prd-setting-hd',
+    name: 'HD Long-Wear Setting Spray',
+    category: 'Setting & Prep Sprays',
+    description:
+      'A humidity-resistant setting spray that locks makeup in place for long muhurthams, receptions, and dance floors.',
+    price: 1499,
     image:
       'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80',
     badge: 'Bestseller',
@@ -68,39 +112,13 @@ export const products = [
     rating: 4.8,
   },
   {
-    id: 'prd-spray-dewy',
-    name: 'Dewy Glow Setting Spray',
-    category: 'Setting Sprays',
+    id: 'prd-prep-rosewater',
+    name: 'Rose Water Prep Mist',
+    category: 'Setting & Prep Sprays',
     description:
-      'Hydrating mist infused with skin-loving ingredients for a fresh, dewy glow that holds.',
-    price: 26,
-    image:
-      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80',
-    badge: null,
-    inStock: true,
-    rating: 4.6,
-  },
-  {
-    id: 'prd-tool-lash-curler',
-    name: 'Precision Lash Curler',
-    category: 'Tools & Accessories',
-    description:
-      'A gentle, no-pinch curler that lifts lashes for an instant wide-eyed effect.',
-    price: 18,
-    image:
-      'https://images.unsplash.com/photo-1631214540553-ff044a3ff1d4?auto=format&fit=crop&w=900&q=80',
-    badge: null,
-    inStock: true,
-    rating: 4.7,
-  },
-  {
-    id: 'prd-tool-sponge-set',
-    name: 'Blending Sponge Set',
-    category: 'Tools & Accessories',
-    description:
-      'A set of three soft, bouncy sponges for streak-free blending of cream and liquid products.',
-    price: 16,
-    originalPrice: 20,
+      'A soothing rose-water prep mist that hydrates and preps skin for a smooth, fresh base before makeup application.',
+    price: 699,
+    originalPrice: 849,
     image:
       'https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&w=900&q=80',
     badge: 'Sale',

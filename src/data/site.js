@@ -7,29 +7,30 @@ export const navLinks = [
 ]
 
 export const brand = {
-  name: 'Melouz',
-  fullName: 'Melouz Makeup Artistry',
-  tagline: 'Artistry that feels like you.',
+  name: 'Veloura',
+  fullName: 'Veloura Makeup Artistry',
+  tagline: 'Timeless bridal beauty, crafted for your big day.',
   description:
-    'Professional makeup artistry and curated beauty essentials for every unforgettable moment.',
+    'Chennai-based bridal and editorial makeup artistry, with curated beauty essentials for Indian skin tones and long-wear celebrations.',
 }
 
 export const contactInfo = {
-  phone: '+1 (555) 234-8176',
-  email: 'hello@melouzartistry.com',
-  address: '128 Rosewood Avenue, Suite 4, Los Angeles, CA',
-  hours: 'Mon – Sat: 9:00 AM – 6:00 PM',
+  phone: '+91 98765 43210',
+  email: 'hello@velouraartistry.in',
+  address: '12, 2nd Floor, Khader Nawaz Khan Road, Nungambakkam, Chennai, Tamil Nadu 600006',
+  hours: 'Tue – Sun: 10:00 AM – 7:00 PM (By appointment)',
 }
 
 export const socials = [
   { platform: 'Instagram', href: 'https://instagram.com/', label: 'Instagram' },
-  { platform: 'Pinterest', href: 'https://pinterest.com/', label: 'Pinterest' },
-  { platform: 'TikTok', href: 'https://tiktok.com/', label: 'TikTok' },
+  { platform: 'Pinterest', href: 'https://www.pinterest.com/', label: 'Pinterest' },
+  { platform: 'TikTok', href: 'https://www.youtube.com/', label: 'TikTok' },
 ]
 
 export function formatPrice(amount) {
-  return new Intl.NumberFormat('en-US', {
+  return new Intl.NumberFormat('en-IN', {
     style: 'currency',
-    currency: 'USD',
+    currency: 'INR',
+    maximumFractionDigits: 0,
   }).format(amount)
 }

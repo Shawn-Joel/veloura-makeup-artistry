@@ -4,14 +4,14 @@ import { stats } from '../data/highlights'
 
 const values = [
   {
-    title: 'Artistry with intention',
+    title: 'Artistry for your tradition',
     description:
-      'Every brushstroke is chosen to enhance your natural beauty, not mask it.',
+      'Every look is crafted to complement your saree or lehenga, jewellery, and the rituals that make your day special.',
   },
   {
-    title: 'A calm, luxe experience',
+    title: 'Calm, pampering experience',
     description:
-      'From consultation to final touch, we create a relaxed space where you feel cared for.',
+      'From trial to the final touch, we create a relaxed, luxe space so you feel confident and cared for on your big day.',
   },
 ]
 
@@ -27,8 +27,8 @@ function AboutSection() {
             />
             <div className="relative overflow-hidden rounded-[1.75rem] border border-line">
               <img
-                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80"
-                alt="Makeup artistry tools and products arranged on a clean studio surface"
+                src="https://images.pexels.com/photos/1926620/pexels-photo-1926620.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Indian woman in traditional attire with elegant makeup"
                 className="h-[380px] w-full object-cover sm:h-[460px] lg:h-[560px]"
                 loading="lazy"
                 decoding="async"
@@ -41,7 +41,7 @@ function AboutSection() {
                 </div>
                 <div>
                   <p className="font-serif text-lg font-semibold leading-none text-ink">
-                    Melouz
+                    Veloura
                   </p>
                   <p className="mt-1 text-xs uppercase tracking-[0.16em] text-body">
                     Makeup Artistry
@@ -63,16 +63,17 @@ function AboutSection() {
             </h2>
 
             <p className="mt-6 text-base leading-relaxed text-body">
-              {brand.fullName} is a luxury makeup studio built on one belief:
-              the best makeup feels like you — just more radiant. We specialise
-              in soft, timeless looks for brides, creatives, and anyone
-              celebrating a moment that matters.
+              {brand.fullName} is a Chennai-based bridal makeup studio built on
+              one belief: the best makeup feels like you — just more radiant. We
+              specialise in timeless Indian bridal looks, from muhurtham and
+              sangeet to reception glam, for every skin tone and tradition.
             </p>
             <p className="mt-4 text-base leading-relaxed text-body">
-              With a personalised approach and a curated kit of skin-loving
-              products, we create flawless, long-wear finishes that look
-              beautiful in person and on camera. Your comfort, confidence, and
-              glow are always at the heart of our work.
+              With a personalised approach and a curated kit chosen for Indian
+              skin tones and humid weather, we create flawless, long-wear
+              finishes that look beautiful in person and on camera. Your
+              comfort, confidence, and bridal glow are always at the heart of
+              our work.
             </p>
 
             <div className="mt-8 space-y-5">

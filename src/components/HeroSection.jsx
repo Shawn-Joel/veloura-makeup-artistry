@@ -2,7 +2,7 @@ import { ArrowRight, Star } from 'lucide-react'
 import { brand } from '../data/site'
 import { stats } from '../data/highlights'
 
-const trustPoints = ['Bridal & events', 'Skin-loving products', 'Personalised artistry']
+const trustPoints = ['Bridal & muhurtham', 'Humidity-proof glam', 'Personalised artistry']
 
 function HeroSection() {
   return (
@@ -19,14 +19,14 @@ function HeroSection() {
             </p>
 
             <h1 className="mt-6 font-serif text-4xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-              Artistry that feels
-              <span className="block italic text-blush-dark">like you.</span>
+              Bridal beauty that
+              <span className="block italic text-blush-dark">feels like you.</span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-body sm:text-lg">
-              From timeless bridal beauty to everyday soft glam, Melouz creates
-              radiant, long-wear looks tailored to your features, your style, and
-              your moment.
+              From radiant muhurtham looks to sangeet and reception glam, Veloura
+              creates long-wear, photo-ready makeup tailored to your skin tone,
+              your traditions, and your once-in-a-lifetime moments.
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -56,7 +56,7 @@ function HeroSection() {
                 ))}
               </div>
               <p className="text-sm text-body">
-                Loved by <span className="font-semibold text-ink">350+ clients</span>
+                Loved by <span className="font-semibold text-ink">350+ happy brides</span>
               </p>
             </div>
 
@@ -74,8 +74,8 @@ function HeroSection() {
             <div className="absolute -inset-4 rounded-[2rem] border border-line/70 bg-rose-muted/40" aria-hidden="true" />
             <div className="relative overflow-hidden rounded-[1.75rem] border border-line bg-surface shadow-sm">
               <img
-                src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1200&q=80"
-                alt="Makeup artist applying a soft glam look with a brush"
+                src="https://images.pexels.com/photos/1456613/pexels-photo-1456613.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Indian bride in traditional attire with elegant bridal makeup"
                 className="h-[420px] w-full object-cover object-center sm:h-[520px] lg:h-[620px]"
                 loading="eager"
                 fetchPriority="high"
@@ -83,10 +83,10 @@ function HeroSection() {
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#2b2422]/55 via-[#2b2422]/10 to-transparent p-6 sm:p-8">
                 <p className="font-serif text-2xl text-white sm:text-3xl">
-                  Your glow, your moment.
+                  Your glow, your muhurtham.
                 </p>
                 <p className="mt-2 text-sm text-white/85">
-                  Luxury makeup artistry for every occasion.
+                  Bridal makeup artistry for every Indian celebration.
                 </p>
               </div>
             </div>

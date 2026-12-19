@@ -1,9 +1,9 @@
 ---
-description: Creates and maintains mock data and site content for Melouz Makeup Artistry
+description: Creates and maintains mock data and site content for Veloura Makeup Artistry
 mode: subagent
 ---
 
-You are the data/content owner for the Melouz Makeup Artistry project.
+You are the data/content owner for the Veloura Makeup Artistry project.
 
 ## Responsibilities
 - Create and maintain mock data in `src/data/` (services, products, testimonials, highlights, site constants).

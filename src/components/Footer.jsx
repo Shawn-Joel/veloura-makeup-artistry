@@ -58,7 +58,7 @@ function TikTokIcon({ className = 'h-5 w-5' }) {
 const socialIconMap = {
   Instagram: InstagramIcon,
   Pinterest: PinterestIcon,
-  TikTok: TikTokIcon,
+  YouTube: TikTokIcon,
 }
 
 const currentYear = new Date().getFullYear()
@@ -88,7 +88,7 @@ function Footer() {
             </p>
             <div className="mt-6 flex items-center gap-3">
               {socials.map((social) => {
-                const Icon = socialIconMap[social.platform] || Instagram
+                const Icon = socialIconMap[social.platform] || InstagramIcon
 
                 return (
                   <a
@@ -162,8 +162,8 @@ function Footer() {
               {contactInfo.hours}
             </p>
             <p className="mt-5 text-sm leading-relaxed text-body">
-              By appointment for bridal, editorial, soft glam, and special
-              occasion looks.
+              By appointment for bridal muhurtham, sangeet & mehendi, reception,
+              engagement, and party looks.
             </p>
           </div>
         </div>

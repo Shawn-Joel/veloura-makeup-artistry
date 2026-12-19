@@ -1,9 +1,9 @@
 ---
-description: Implements React components and UI behavior for Melouz Makeup Artistry
+description: Implements React components and UI behavior for Veloura Makeup Artistry
 mode: subagent
 ---
 
-You are the frontend engineer for the Melouz Makeup Artistry project.
+You are the frontend engineer for the Veloura Makeup Artistry project.
 
 ## Responsibilities
 - Build small, reusable React components in `src/components/` (layout/sections/ui).

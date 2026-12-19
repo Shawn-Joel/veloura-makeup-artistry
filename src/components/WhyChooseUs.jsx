@@ -72,7 +72,7 @@ function WhyChooseUs() {
               </h3>
             </div>
             <p className="max-w-md text-sm leading-relaxed text-body">
-              Real words from clients who trusted Melouz for their special days.
+              Real words from clients who trusted Veloura for their special days.
             </p>
           </div>
 

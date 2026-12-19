@@ -1,82 +1,101 @@
-﻿export const serviceCategories = ['Bridal', 'Editorial', 'Soft Glam', 'Special Occasion']
+export const serviceCategories = [
+  'Bridal',
+  'Sangeet & Mehendi',
+  'Reception Glam',
+  'Engagement / Party',
+  'Draping & Hair Styling',
+]
 
 export const services = [
   {
-    id: 'svc-bridal-signature',
-    name: 'Signature Bridal Glam',
+    id: 'svc-bridal-muhurtham',
+    name: 'Muhurtham Bridal Makeup',
     category: 'Bridal',
     description:
-      'A timeless, photo-ready bridal look tailored to your features, dress, and wedding theme. Includes a personalised consultation for a flawless, long-wear finish.',
-    price: 220,
-    duration: '120 min',
+      'A radiant, long-wear bridal look crafted for your muhurtham — with HD base, traditional detailing, and a finish that stays flawless through rituals, happy tears, and photography.',
+    price: 28000,
+    duration: '150 min',
     image:
-      'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80',
+      'https://images.pexels.com/photos/1456613/pexels-photo-1456613.jpeg?auto=compress&cs=tinysrgb&w=900',
     featured: true,
-    tags: ['Consultation included', 'Long-wear finish'],
+    tags: ['HD base', 'Muhurtham-ready'],
   },
   {
-    id: 'svc-bridal-party',
-    name: 'Bridal Party Glam',
+    id: 'svc-bridal-north-south',
+    name: 'South & North Indian Bridal Look',
     category: 'Bridal',
     description:
-      'Soft, cohesive makeup for bridesmaids and loved ones, designed to complement the bride while letting each person shine.',
-    price: 120,
-    duration: '75 min',
+      'A customised bridal look inspired by your tradition — from soft South Indian glow to regal North Indian glam — tailored to your saree or lehenga, jewellery, and skin tone.',
+    price: 32000,
+    duration: '180 min',
     image:
-      'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=80',
-    featured: false,
-    tags: ['Group friendly', 'Custom look'],
+      'https://images.pexels.com/photos/27155552/pexels-photo-27155552.jpeg?auto=compress&cs=tinysrgb&w=900',
+    featured: true,
+    tags: ['Custom tradition', 'Jewellery setting'],
   },
   {
-    id: 'svc-editorial',
-    name: 'Editorial & Photoshoot',
-    category: 'Editorial',
+    id: 'svc-sangeet-glam',
+    name: 'Sangeet Glam',
+    category: 'Sangeet & Mehendi',
     description:
-      'Bold, camera-ready artistry for campaigns, lookbooks, and creative shoots. Crafted to read beautifully under studio lights and on lens.',
-    price: 180,
+      'A luminous, dance-proof look with defined eyes and a glowing base that holds up through sangeet celebrations and endless photos.',
+    price: 12000,
     duration: '90 min',
     image:
-      'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=900&q=80',
-    featured: true,
-    tags: ['Camera-ready', 'Creative direction'],
+      'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=900&q=80',
+    featured: false,
+    tags: ['Dance-proof', 'Glow finish'],
   },
   {
-    id: 'svc-soft-glam',
-    name: 'Soft Glam Session',
-    category: 'Soft Glam',
+    id: 'svc-mehendi-look',
+    name: 'Mehendi Fresh Glow',
+    category: 'Sangeet & Mehendi',
     description:
-      'A radiant, natural-glam look that enhances your features with soft definition and a luminous glow. Perfect for everyday luxury.',
-    price: 95,
+      'A fresh, dewy makeup look with soft colours and lightweight comfort — perfect for daytime mehendi functions and candid moments.',
+    price: 8500,
+    duration: '75 min',
+    image:
+      'https://images.pexels.com/photos/1926620/pexels-photo-1926620.jpeg?auto=compress&cs=tinysrgb&w=900',
+    featured: false,
+    tags: ['Lightweight', 'Daytime glow'],
+  },
+  {
+    id: 'svc-reception-glam',
+    name: 'Reception Glam',
+    category: 'Reception Glam',
+    description:
+      'A polished evening look with sculpted definition, statement eyes or lips, and a photo-ready finish made for your reception spotlight.',
+    price: 15000,
+    duration: '100 min',
+    image:
+      'https://images.pexels.com/photos/3014856/pexels-photo-3014856.jpeg?auto=compress&cs=tinysrgb&w=900',
+    featured: false,
+    tags: ['Evening glam', 'Photo-ready'],
+  },
+  {
+    id: 'svc-engagement-party',
+    name: 'Engagement / Party Makeup',
+    category: 'Engagement / Party',
+    description:
+      'An elegant, occasion-ready look for engagements, roka, birthdays, and celebrations — tailored to your outfit and personal style.',
+    price: 9000,
+    duration: '75 min',
+    image:
+      'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80',
+    featured: false,
+    tags: ['Occasion-ready', 'Custom look'],
+  },
+  {
+    id: 'svc-draping-hair',
+    name: 'Saree Draping & Hair Styling',
+    category: 'Draping & Hair Styling',
+    description:
+      'Professional saree/dupatta draping and hair styling to complete your look — from classic bridal pleats to modern, secure styles that last all day.',
+    price: 3500,
     duration: '60 min',
     image:
-      'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80',
     featured: false,
-    tags: ['Natural glow', 'Lashes optional'],
-  },
-  {
-    id: 'svc-special-occasion',
-    name: 'Special Occasion Glam',
-    category: 'Special Occasion',
-    description:
-      'From birthdays to galas, get a polished, confidence-boosting look that lasts through every photo and celebration.',
-    price: 130,
-    duration: '75 min',
-    image:
-      'https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=900&q=80',
-    featured: false,
-    tags: ['Event-ready', 'Long-wear finish'],
-  },
-  {
-    id: 'svc-soft-glam-lesson',
-    name: 'Soft Glam Masterclass',
-    category: 'Soft Glam',
-    description:
-      'A one-on-one lesson where you learn techniques, product choices, and a routine you can recreate with ease at home.',
-    price: 150,
-    duration: '90 min',
-    image:
-      'https://images.unsplash.com/photo-1457972729786-0411a3b2b626?auto=format&fit=crop&w=900&q=80',
-    featured: false,
-    tags: ['Personalised tips', 'Take-home routine'],
+    tags: ['Saree draping', 'Long-lasting style'],
   },
 ]

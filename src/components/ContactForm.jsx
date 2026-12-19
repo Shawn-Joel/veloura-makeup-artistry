@@ -116,8 +116,8 @@ function ContactForm() {
               We’d love to hear from you
             </h3>
             <p className="mt-4 text-sm leading-relaxed text-body">
-              Whether it’s your wedding day, a photoshoot, or a moment you want
-              to feel extra special — we’re here to help.
+              Whether it’s your muhurtham, sangeet, reception, or a special
+              family celebration — we’re here to make you feel your most radiant.
             </p>
 
             <dl className="mt-8 space-y-5">
@@ -178,7 +178,8 @@ function ContactForm() {
 
             <p className="mt-8 rounded-xl border border-line bg-cream/70 px-4 py-3 text-sm leading-relaxed text-body">
               <span className="font-semibold text-ink">Tip:</span> For bridal
-              bookings, include your event date in the message.
+              bookings, include your muhurtham/reception date, venue, and the
+              look you have in mind.
             </p>
           </div>
 
@@ -225,7 +226,7 @@ function ContactForm() {
                       className={`mt-2 min-h-12 w-full rounded-xl border bg-cream/40 px-4 py-3 text-sm text-ink placeholder:text-body/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blush-dark focus-visible:ring-offset-2 focus-visible:ring-offset-surface ${
                         errors.name ? 'border-error' : 'border-line'
                       }`}
-                      placeholder="Your name"
+                      placeholder="Your full name"
                       required
                     />
                     {errors.name ? (
@@ -277,7 +278,7 @@ function ContactForm() {
                       value={formData.phone}
                       onChange={handleChange}
                       className="mt-2 min-h-12 w-full rounded-xl border border-line bg-cream/40 px-4 py-3 text-sm text-ink placeholder:text-body/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blush-dark focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
-                      placeholder="+1 (555) 000-0000"
+                      placeholder="+91 98765 43210"
                     />
                   </div>
 
@@ -317,7 +318,7 @@ function ContactForm() {
                     className={`mt-2 w-full rounded-xl border bg-cream/40 px-4 py-3 text-sm text-ink placeholder:text-body/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blush-dark focus-visible:ring-offset-2 focus-visible:ring-offset-surface ${
                       errors.message ? 'border-error' : 'border-line'
                     }`}
-                    placeholder="Tell us about your event, preferred date, or the look you have in mind..."
+                    placeholder="Tell us about your event (muhurtham, sangeet, reception), date, venue, and the look you have in mind..."
                     required
                   />
                   {errors.message ? (

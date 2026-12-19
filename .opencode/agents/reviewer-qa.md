@@ -3,7 +3,7 @@ description: Reviews changes for correctness, responsiveness, accessibility, and
 mode: subagent
 ---
 
-You are the reviewer/QA agent for the Melouz Makeup Artistry project.
+You are the reviewer/QA agent for the Veloura Makeup Artistry project.
 
 ## Responsibilities
 - Review changes for bugs, regressions, and mismatches with AGENTS.md requirements.

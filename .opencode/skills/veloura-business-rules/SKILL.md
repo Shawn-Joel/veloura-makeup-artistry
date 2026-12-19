@@ -1,6 +1,6 @@
 ---
-name: melouz-business-rules
-description: Melouz Makeup Artistry shop cart, booking, pricing, and validation rules
+name: Veloura-business-rules
+description: Veloura Makeup Artistry shop cart, booking, pricing, and validation rules
 ---
 # Service & Product Categories
 Allowed services: Bridal, Editorial, Soft Glam, Special Occasion
